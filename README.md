@@ -1,3 +1,7 @@
+# NCET 2026 Score Calculator
+
+Built by [Aarush Rawal](https://aaruxhhh.github.io/).
+
 Hey everyone,
 
 Manually checking response sheets against the official answer key is a massive headache, so I built a free web app to automate the whole thing for NCET 2026.
