@@ -2,7 +2,7 @@
 
 A premium glassmorphism web app to calculate your NCET 2026 score by uploading response-sheet PDFs.
 
-**Built by [Aarush Rawal](https://aaruxhhh.github.io/) ([u/ruxh_alt](https://www.reddit.com/user/ruxh_alt))**
+**Built by [Aarush Rawal](https://aaruxhhh.github.io/)**
 
 ---
 
